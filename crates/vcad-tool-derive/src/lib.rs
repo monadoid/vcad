@@ -1,8 +1,11 @@
+//! Procedural macro helpers for VCAD tool schemas.
+
 use proc_macro::TokenStream;
 use proc_macro2::TokenStream as TokenStream2;
 use quote::quote;
 use syn::{parse_macro_input, DeriveInput, Expr, Fields, Lit, Meta};
 
+/// Derives tool schema metadata for VCAD tool enums.
 #[proc_macro_derive(ToolSchema, attributes(tool))]
 pub fn derive_tool_schema(input: TokenStream) -> TokenStream {
     let input = parse_macro_input!(input as DeriveInput);

@@ -16,6 +16,7 @@ step = []
 gltf = ["dep:gltf", "dep:base64"]
 usd = []
 drafting = ["dep:vcad-kernel-drafting"]
+no-builtin-font = ["vcad-kernel/no-builtin-font"]
 
 [dependencies]
 vcad-ir = { workspace = true }

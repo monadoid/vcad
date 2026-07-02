@@ -150,9 +150,9 @@ thiserror = "2"
 # Path-only deps from sibling repos go through path locally; the version is
 # what cargo publish embeds into the registry manifest. Bump these when the
 # sibling repo cuts a release; sync-version.mjs does NOT touch them.
-tang = { path = "../tang/crates/tang", version = "0.2" }
-tang-la = { path = "../tang/crates/tang-la", version = "0.1" }
-tang-expr = { path = "../tang/crates/tang-expr", version = "0.1" }
+tang = { git = "https://github.com/ecto/tang", rev = "9d28b81067f1a416c73a9e84b7f4f9af29bbfa34" }
+tang-la = { git = "https://github.com/ecto/tang", rev = "9d28b81067f1a416c73a9e84b7f4f9af29bbfa34" }
+tang-expr = { git = "https://github.com/ecto/tang", rev = "9d28b81067f1a416c73a9e84b7f4f9af29bbfa34" }
 slotmap = "1"
 anyhow = "1"
 toml = "0.8"
